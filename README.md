@@ -4,8 +4,7 @@ Página web estática para uma vitrine de fantasias, com categorias para persona
 
 ## Executar
 
-Abra `index.html` em um navegador moderno. Não há servidor ou etapa de build necessários.
-
+Abra `index.html` em um navegador 
 ## Arquivos
 
 - `index.html`: conteúdo e navegação da página.
