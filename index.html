@@ -3,14 +3,12 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Pegasus Fantasy — fantasias de personagens, mascotes e temas de Halloween." />
     <title>Pegasus Fantasy</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:wght@500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="style.css" />
   </head>
-  <body>
-    <header class="site-header" id="topo">
+  <body id="topo">
+    <header class="site-header">
       <a class="brand" href="#topo">
         <span class="brand-mark" aria-hidden="true">✦</span>
         <span>Pegasus <strong>Fantasy</strong></span>
@@ -27,6 +25,7 @@
         </details>
       </nav>
     </header>
+
     <main>
       <section class="hero">
         <div class="hero-copy">
@@ -34,7 +33,93 @@
           <p>Personagens, mascotes e temas de Halloween.</p>
           <a class="button" href="#categorias">Ver categorias</a>
         </div>
+        <figure class="photo hero-photo">
+          <img src="assets/hero-fantasia-asas.svg" width="800" height="1200" fetchpriority="high" decoding="async" alt="Pessoa com máscara verde bordada e asas de penas de pavão em fantasia colorida" />
+        </figure>
+      </section>
+
+      <section class="section" id="categorias">
+        <div class="section-head">
+          <div>
+            <h2>Categorias</h2>
+            <p class="section-lead">Três caminhos para escolher a próxima fantasia.</p>
+          </div>
+          <figure class="photo section-photo">
+            <img src="assets/categorias-arara-fantasias.svg" width="900" height="600" loading="lazy" decoding="async" alt="Arara com fantasias coloridas penduradas em cabides" />
+          </figure>
+        </div>
+        <div class="cards">
+          <a class="card" href="#personagens">
+            <span class="card-mark" aria-hidden="true">✦</span>
+            <h3>Personagens</h3>
+            <p>Figuras de histórias, telas e imaginação.</p>
+          </a>
+          <a class="card" href="#mascotes">
+            <span class="card-mark" aria-hidden="true">✦</span>
+            <h3>Mascotes</h3>
+            <p>Personagens grandes, feitos para chamar atenção.</p>
+          </a>
+          <a class="card" href="#temas-halloween">
+            <span class="card-mark" aria-hidden="true">✦</span>
+            <h3>Temas de Halloween</h3>
+            <p>Clima de mistério para a noite mais sombria do ano.</p>
+          </a>
+        </div>
+      </section>
+
+      <section class="section category" id="personagens">
+        <div class="category-copy">
+          <h2>Personagens</h2>
+          <p>Para quem já tem um personagem em mente — ou quer descobrir um. Ideias que vão dos clássicos às histórias de aventura.</p>
+          <ul class="chips">
+            <li>Clássicos</li>
+            <li>Aventura</li>
+            <li>Contos</li>
+            <li>Heróis</li>
+          </ul>
+        </div>
+        <figure class="photo section-photo">
+          <img src="assets/personagens-cavaleiro-medieval.svg" width="900" height="470" loading="lazy" decoding="async" alt="Pessoa fantasiada de cavaleiro medieval com armadura e alabarda" />
+        </figure>
+      </section>
+
+      <section class="section category category--reverse" id="mascotes">
+        <div class="category-copy">
+          <h2>Mascotes</h2>
+          <p>Fantasias de corpo inteiro, pensadas para eventos, festas e fotos.</p>
+          <ul class="chips">
+            <li>Corpo inteiro</li>
+            <li>Eventos</li>
+            <li>Festas</li>
+          </ul>
+        </div>
+        <figure class="photo section-photo">
+          <img src="assets/mascotes-urso.svg" width="900" height="600" loading="lazy" decoding="async" alt="Mascote de urso de corpo inteiro com capa vermelha" />
+        </figure>
+      </section>
+
+      <section class="section category" id="temas-halloween">
+        <div class="category-copy">
+          <h2>Temas de Halloween</h2>
+          <p>Do assustador ao divertido: temas para entrar no clima da data sem perder a graça.</p>
+          <ul class="chips">
+            <li>Assustador</li>
+            <li>Divertido</li>
+            <li>Mistério</li>
+          </ul>
+        </div>
+        <figure class="photo section-photo">
+          <img src="assets/halloween-abobora.svg" width="900" height="470" loading="lazy" decoding="async" alt="Figura com cabeça de abóbora em floresta com névoa alaranjada" />
+        </figure>
       </section>
     </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#topo">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <span>Pegasus <strong>Fantasy</strong></span>
+      </a>
+      <p>Personagens, mascotes e temas de Halloween.</p>
+    </footer>
   </body>
 </html>
