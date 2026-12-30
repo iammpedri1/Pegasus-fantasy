@@ -1,11 +1,36 @@
 # Pegasus Fantasy
 
-Página web estática para uma vitrine de fantasias, com categorias para personagens, mascotes e temas de Halloween. O projeto usa HTML e CSS, com layout responsivo e navegação por seções.
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-## Executar
+Página de fantasias de personagens, mascotes e temas de Halloween.
 
-Abra `index.html` em um navegador 
-## Arquivos
+## Demonstração
 
-- `index.html`: conteúdo e navegação da página.
-- `style.css`: estilos e comportamento responsivo.
+![Página Pegasus Fantasy com foto de fantasia com asas e as seções de categorias](docs/demo.svg)
+
+## Funcionalidades
+
+- Seções de Categorias, Personagens, Mascotes e Temas de Halloween, com foto em cada uma.
+- Menu Categorias que leva direto para cada seção da página.
+- Layout que se adapta a telas de celular e de computador.
+
+## Pré-requisitos
+
+- Um navegador.
+
+## Como executar
+
+```bash
+git clone https://github.com/iammpedri1/Pegasus-fantasy.git
+cd Pegasus-fantasy
+```
+
+Depois, abra o arquivo `index.html` no navegador.
+
+## Uso
+
+Ao abrir a página, o botão "Ver categorias" leva para as três categorias: Personagens, Mascotes e Temas de Halloween.
+
+## Licença
+
+Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE).
