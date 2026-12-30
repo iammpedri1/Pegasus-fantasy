@@ -5,7 +5,7 @@
   --ink: #38261f;
   --muted: #78665e;
   --orange: #ef7628;
-  --orange-dark: #c95118;
+  --orange-dark: #b44a12;
   --line: #ead9c8;
   --display: Georgia, "Times New Roman", serif;
   --body: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -158,9 +158,9 @@ a:focus-visible, summary:focus-visible {
   align-items: center;
   justify-content: center;
   padding: 11px 22px;
-  border: 2px solid var(--orange);
+  border: 2px solid var(--orange-dark);
   border-radius: 999px;
-  background: var(--orange);
+  background: var(--orange-dark);
   color: #fff;
   font-size: 0.94rem;
   font-weight: 700;
@@ -169,8 +169,8 @@ a:focus-visible, summary:focus-visible {
 
 .button:hover {
   transform: translateY(-2px);
-  border-color: var(--orange-dark);
-  background: var(--orange-dark);
+  border-color: #9a3f0f;
+  background: #9a3f0f;
 }
 
 /* Photos (local assets only) */
@@ -191,7 +191,9 @@ a:focus-visible, summary:focus-visible {
   transition: transform 400ms ease;
 }
 
-.photo:hover img { transform: scale(1.03); }
+@media (hover: hover) {
+  .photo:hover img { transform: scale(1.03); }
+}
 
 .hero-photo {
   justify-self: end;
@@ -344,4 +346,5 @@ a:focus-visible, summary:focus-visible {
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: 0.01ms !important; }
+  .button:hover, .card:hover, .photo:hover img { transform: none; }
 }
