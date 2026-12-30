@@ -19,7 +19,6 @@ html {
 }
 
 body {
-  min-width: 320px;
   margin: 0;
   background: var(--paper);
   color: var(--ink);
@@ -89,6 +88,15 @@ a:focus-visible, summary:focus-visible {
 }
 
 .site-nav summary::-webkit-details-marker { display: none; }
+
+.site-nav summary::after {
+  margin-left: 6px;
+  content: "▾";
+  font-size: 0.8em;
+  transition: transform 160ms ease;
+}
+
+.dropdown[open] summary::after { transform: rotate(180deg); }
 
 .site-nav > a:hover, .site-nav summary:hover, .dropdown[open] summary {
   background: #fff0de;
@@ -319,13 +327,18 @@ a:focus-visible, summary:focus-visible {
 }
 
 @media (max-width: 480px) {
-  .site-header { padding-top: 13px; padding-bottom: 13px; gap: 10px; }
+  .site-header { padding: 13px 16px; gap: 10px; }
   .brand { font-size: 1.05rem; }
   .brand-mark { width: 32px; height: 32px; }
-  .site-nav > a, .site-nav summary { padding: 7px 11px; font-size: 0.88rem; }
+  .site-nav > a { display: none; }
+  .site-nav summary { padding: 7px 11px; font-size: 0.88rem; }
   .hero { padding-top: 40px; padding-bottom: 40px; }
   .hero h1 { font-size: 3.1rem; }
   .section { padding-bottom: 44px; }
+}
+
+@media (max-width: 360px) {
+  .site-header .brand-mark { display: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
