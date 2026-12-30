@@ -1,6 +1,6 @@
 # Pegasus Fantasy
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-blue.svg)](LICENSE)
 
 Página de fantasias de personagens, mascotes e temas de Halloween.
 
@@ -10,13 +10,9 @@ Página de fantasias de personagens, mascotes e temas de Halloween.
 
 ## Funcionalidades
 
-- Seções de Categorias, Personagens, Mascotes e Temas de Halloween, com foto em cada uma.
-- Menu Categorias que leva direto para cada seção da página.
-- Layout que se adapta a telas de celular e de computador.
-
-## Pré-requisitos
-
-- Um navegador.
+- Seções de Personagens, Mascotes e Temas de Halloween, com foto em cada uma.
+- Menu Categorias que leva direto para cada seção.
+- Layout que se adapta a celular e computador.
 
 ## Como executar
 
@@ -25,11 +21,11 @@ git clone https://github.com/iammpedri1/Pegasus-fantasy.git
 cd Pegasus-fantasy
 ```
 
-Depois, abra o arquivo `index.html` no navegador.
+Depois, abra o `index.html` no navegador.
 
 ## Uso
 
-Ao abrir a página, o botão "Ver categorias" leva para as três categorias: Personagens, Mascotes e Temas de Halloween.
+O botão "Ver categorias" leva para as três categorias da página.
 
 ## Licença
 
