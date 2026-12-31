@@ -25,7 +25,7 @@ Depois, abra o `index.html` no navegador.
 
 ## Uso
 
-O botão "Ver categorias" leva para as três categorias da página.
+Para uma festa de Halloween, a seção Temas de Halloween mostra as fantasias desse tema, separadas das de Personagens e Mascotes.
 
 ## Licença
 
