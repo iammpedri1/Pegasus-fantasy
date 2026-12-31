@@ -3,144 +3,333 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Pegasus Fantasy — fantasias de personagens, mascotes e temas de Halloween." />
-    <meta name="theme-color" content="#fff8ec" />
-    <title>Pegasus Fantasy</title>
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='50' fill='%23ef7628'/%3E%3Ctext x='50' y='68' font-size='56' text-anchor='middle' fill='white'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E" />
+    <meta name="description" content="Pegasus Fantasy — ideias de fantasias de personagens, mascotes e temas de Halloween." />
+    <title>Pegasus Fantasy — Fantasias</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body id="topo">
     <header class="site-header">
-      <a class="brand" href="#topo">
-        <span class="brand-mark" aria-hidden="true">✦</span>
+      <a class="brand" href="#topo" aria-label="Pegasus Fantasy — início">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 4c-5 0-9 2.5-11 7l-4 6 6-1c4.5-1 8-5 9-12Z"/><path d="M9 11c-2.5.5-4.5 2-5.5 4.5C5.5 15 7 14.5 8 13.5"/></svg>
+        </span>
         <span>Pegasus <strong>Fantasy</strong></span>
       </a>
       <nav class="site-nav" aria-label="Principal">
-        <a href="#topo">Início</a>
-        <details class="dropdown">
-          <summary>Categorias</summary>
-          <ul class="dropdown-menu">
-            <li><a href="#personagens">Personagens</a></li>
-            <li><a href="#mascotes">Mascotes</a></li>
-            <li><a href="#temas-halloween">Temas de Halloween</a></li>
-          </ul>
-        </details>
+        <a href="#categorias">Categorias</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#personagens">Personagens</a>
+        <a href="#mascotes">Mascotes</a>
+        <a class="nav-cta" href="#temas-halloween">Halloween</a>
       </nav>
     </header>
 
     <main>
+      <!-- Hero: dois caminhos claros -->
       <section class="hero">
         <div class="hero-copy">
-          <h1>Fantasias</h1>
-          <p>Personagens, mascotes e temas de Halloween.</p>
-          <a class="button" href="#categorias">Ver categorias</a>
+          <p class="eyebrow">Personagens · Mascotes · Halloween</p>
+          <h1>Escolha quem você vai ser <em>na festa.</em></h1>
+          <p class="hero-lead">Ideias de fantasias para personagens, mascotes e temas de Halloween — navegue pelas categorias ou vá direto ao clima da noite mais sombria do ano.</p>
+          <div class="hero-actions">
+            <a class="button button--primary" href="#categorias">Ver categorias
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="button button--dark" href="#temas-halloween">
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13.5A8.5 8.5 0 1 1 10.5 4a7 7 0 0 0 9.5 9.5Z"/></svg>
+              Temas de Halloween</a>
+          </div>
+          <ul class="hero-paths">
+            <li><a href="#personagens"><strong>Personagens</strong><span>clássicos, aventura e contos</span></a></li>
+            <li><a href="#mascotes"><strong>Mascotes</strong><span>corpo inteiro, para eventos e fotos</span></a></li>
+            <li><a href="#temas-halloween"><strong>Halloween</strong><span>do assustador ao divertido</span></a></li>
+          </ul>
         </div>
         <figure class="photo hero-photo">
-          <img src="assets/hero-fantasia-asas.svg" width="800" height="1200" fetchpriority="high" decoding="async" alt="Pessoa com máscara verde bordada e asas de penas de pavão em fantasia colorida" />
+          <img src="assets/hero-fantasia-asas.svg" width="600" height="900" fetchpriority="high" decoding="async" alt="Pessoa com máscara verde bordada e asas de penas de pavão em fantasia colorida" />
+          <figcaption>Asas, máscara e cor: o ponto de partida.</figcaption>
         </figure>
       </section>
 
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker-track">
+          <span>Clássicos</span><span>Aventura</span><span>Contos</span><span>Heróis</span><span>Corpo inteiro</span><span>Eventos</span><span>Assustador</span><span>Divertido</span><span>Mistério</span>
+          <span>Clássicos</span><span>Aventura</span><span>Contos</span><span>Heróis</span><span>Corpo inteiro</span><span>Eventos</span><span>Assustador</span><span>Divertido</span><span>Mistério</span>
+        </div>
+      </div>
+
+      <!-- Categorias em cards grandes -->
       <section class="section" id="categorias">
         <div class="section-head">
-          <div>
-            <h2>Categorias</h2>
-            <p class="section-lead">Três caminhos para escolher a próxima fantasia.</p>
-          </div>
-          <figure class="photo section-photo">
-            <img src="assets/categorias-arara-fantasias.svg" width="900" height="600" loading="lazy" decoding="async" alt="Arara com fantasias coloridas penduradas em cabides" />
-          </figure>
+          <p class="eyebrow">Categorias</p>
+          <h2>Três caminhos para a próxima fantasia</h2>
+          <p class="section-lead">Comece pelo tipo de personagem que combina com a festa — depois refine as ideias no catálogo.</p>
         </div>
-        <div class="cards">
-          <a class="card" href="#personagens">
-            <span class="card-mark" aria-hidden="true">✦</span>
-            <h3>Personagens</h3>
-            <p>Figuras de histórias, telas e imaginação.</p>
+        <div class="category-cards">
+          <a class="category-card" href="#personagens">
+            <img src="assets/personagens-cavaleiro-medieval.svg" width="900" height="470" loading="lazy" decoding="async" alt="Pessoa fantasiada de cavaleiro medieval com armadura e alabarda" />
+            <span class="category-card-body">
+              <strong>Personagens</strong>
+              <span>Figuras de histórias, telas e imaginação.</span>
+              <span class="card-link">Explorar personagens →</span>
+            </span>
           </a>
-          <a class="card" href="#mascotes">
-            <span class="card-mark" aria-hidden="true">✦</span>
-            <h3>Mascotes</h3>
-            <p>Personagens grandes, feitos para chamar atenção.</p>
+          <a class="category-card" href="#mascotes">
+            <img src="assets/mascotes-urso.svg" width="900" height="600" loading="lazy" decoding="async" alt="Mascote de urso de corpo inteiro com capa vermelha" />
+            <span class="category-card-body">
+              <strong>Mascotes</strong>
+              <span>Personagens grandes, feitos para chamar atenção.</span>
+              <span class="card-link">Explorar mascotes →</span>
+            </span>
           </a>
-          <a class="card" href="#temas-halloween">
-            <span class="card-mark" aria-hidden="true">✦</span>
-            <h3>Temas de Halloween</h3>
-            <p>Clima de mistério para a noite mais sombria do ano.</p>
+          <a class="category-card category-card--dark" href="#temas-halloween">
+            <img src="assets/halloween-abobora.svg" width="900" height="470" loading="lazy" decoding="async" alt="Figura com cabeça de abóbora em floresta com névoa alaranjada" />
+            <span class="category-card-body">
+              <strong>Temas de Halloween</strong>
+              <span>Clima de mistério para a noite mais sombria do ano.</span>
+              <span class="card-link">Explorar Halloween →</span>
+            </span>
           </a>
         </div>
       </section>
 
+      <!-- Catálogo de ideias filtrável -->
+      <section class="section" id="catalogo">
+        <div class="section-head">
+          <p class="eyebrow">Catálogo de ideias</p>
+          <h2>Ideias para começar</h2>
+          <p class="section-lead">Temas genéricos para inspirar a escolha. Filtre por categoria ou busque pelo nome do tema.</p>
+        </div>
+
+        <div class="catalog-tools">
+          <div class="filters" role="group" aria-label="Filtrar por categoria">
+            <button type="button" class="filter is-active" data-filter="todas" aria-pressed="true">Todas</button>
+            <button type="button" class="filter" data-filter="personagens" aria-pressed="false">Personagens</button>
+            <button type="button" class="filter" data-filter="mascotes" aria-pressed="false">Mascotes</button>
+            <button type="button" class="filter" data-filter="halloween" aria-pressed="false">Halloween</button>
+          </div>
+          <label class="search">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <span class="sr-only">Buscar tema</span>
+            <input id="busca" type="search" placeholder="Buscar tema… ex.: cavaleiro" autocomplete="off" />
+          </label>
+        </div>
+        <p class="catalog-count" id="catalogo-contagem" aria-live="polite"></p>
+
+        <div class="catalog-grid" id="catalogo-grade">
+          <article class="idea-card" data-category="personagens" data-name="cavaleiro medieval clássico armadura">
+            <img src="assets/personagens-cavaleiro-medieval.svg" width="900" height="470" loading="lazy" decoding="async" alt="Pessoa fantasiada de cavaleiro medieval com armadura e alabarda" />
+            <div class="idea-body">
+              <p class="idea-tag">Personagens · Clássico</p>
+              <h3>Cavaleiro medieval</h3>
+              <p>Armadura, capa e presença de conto de aventura.</p>
+              <a href="#personagens">Ver a seção Personagens →</a>
+            </div>
+          </article>
+          <article class="idea-card" data-category="personagens" data-name="asas máscara carnaval colorido pavão">
+            <img src="assets/hero-fantasia-asas.svg" width="600" height="900" loading="lazy" decoding="async" alt="Pessoa com máscara verde bordada e asas de penas de pavão em fantasia colorida" />
+            <div class="idea-body">
+              <p class="idea-tag">Personagens · Colorido</p>
+              <h3>Máscara com asas</h3>
+              <p>Plumas, bordado e cor para entrar chamando atenção.</p>
+              <a href="#personagens">Ver a seção Personagens →</a>
+            </div>
+          </article>
+          <article class="idea-card idea-card--pattern" data-category="personagens" data-name="herói aventura capa conto clássico">
+            <div class="idea-art" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6l7-3Z"/><path d="m12 8 1.2 2.4 2.6.4-1.9 1.8.5 2.6L12 14l-2.4 1.2.5-2.6-1.9-1.8 2.6-.4L12 8Z"/></svg>
+            </div>
+            <div class="idea-body">
+              <p class="idea-tag">Personagens · Aventura</p>
+              <h3>Herói de aventura</h3>
+              <p>Capa, símbolo próprio e pose de capa de revista.</p>
+              <a href="#personagens">Ver a seção Personagens →</a>
+            </div>
+          </article>
+          <article class="idea-card" data-category="mascotes" data-name="urso mascote corpo inteiro capa">
+            <img src="assets/mascotes-urso.svg" width="900" height="600" loading="lazy" decoding="async" alt="Mascote de urso de corpo inteiro com capa vermelha" />
+            <div class="idea-body">
+              <p class="idea-tag">Mascotes · Corpo inteiro</p>
+              <h3>Urso de capa</h3>
+              <p>Grande, simpático e impossível de ignorar nas fotos.</p>
+              <a href="#mascotes">Ver a seção Mascotes →</a>
+            </div>
+          </article>
+          <article class="idea-card idea-card--pattern" data-category="mascotes" data-name="animal mascote festa evento foto">
+            <div class="idea-art" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="6" r="2.4"/><circle cx="17" cy="6" r="2.4"/><path d="M12 9c4 0 7 2.8 7 6.2 0 3-3 4.8-7 4.8s-7-1.8-7-4.8C5 11.8 8 9 12 9Z"/><circle cx="9.5" cy="14" r=".6" fill="currentColor"/><circle cx="14.5" cy="14" r=".6" fill="currentColor"/></svg>
+            </div>
+            <div class="idea-body">
+              <p class="idea-tag">Mascotes · Eventos</p>
+              <h3>Animal de festa</h3>
+              <p>Personagem de corpo inteiro para receber os convidados.</p>
+              <a href="#mascotes">Ver a seção Mascotes →</a>
+            </div>
+          </article>
+          <article class="idea-card" data-category="halloween" data-name="abóbora halloween névoa floresta mistério">
+            <img src="assets/halloween-abobora.svg" width="900" height="470" loading="lazy" decoding="async" alt="Figura com cabeça de abóbora em floresta com névoa alaranjada" />
+            <div class="idea-body">
+              <p class="idea-tag">Halloween · Mistério</p>
+              <h3>Cabeça de abóbora</h3>
+              <p>O clássico da data, entre o assustador e o divertido.</p>
+              <a href="#temas-halloween">Ver Temas de Halloween →</a>
+            </div>
+          </article>
+          <article class="idea-card idea-card--pattern idea-card--night" data-category="halloween" data-name="fantasma lua noite assustador">
+            <div class="idea-art" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 20v-8a6 6 0 0 1 12 0v8l-2-1.6L14 20l-2-1.6L10 20l-2-1.6L6 20Z"/><circle cx="9.8" cy="11.5" r=".7" fill="currentColor"/><circle cx="14.2" cy="11.5" r=".7" fill="currentColor"/></svg>
+            </div>
+            <div class="idea-body">
+              <p class="idea-tag">Halloween · Assustador</p>
+              <h3>Fantasma da noite</h3>
+              <p>Silhueta clara, olhar vazio e entrada silenciosa.</p>
+              <a href="#temas-halloween">Ver Temas de Halloween →</a>
+            </div>
+          </article>
+          <article class="idea-card" data-category="personagens" data-name="arara fantasias coloridas cabides escolha">
+            <img src="assets/categorias-arara-fantasias.svg" width="900" height="600" loading="lazy" decoding="async" alt="Arara com fantasias coloridas penduradas em cabides" />
+            <div class="idea-body">
+              <p class="idea-tag">Personagens · Para escolher</p>
+              <h3>Arara de fantasias</h3>
+              <p>Quando a dúvida é boa: várias cores, vários personagens.</p>
+              <a href="#categorias">Ver as categorias →</a>
+            </div>
+          </article>
+          <article class="idea-card idea-card--pattern idea-card--night" data-category="halloween" data-name="bruxa chapéu divertido halloween">
+            <div class="idea-art" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 8 14h8L12 3Z"/><path d="M4 17c2.5-1.2 5.5-1.8 8-1.8s5.5.6 8 1.8c-2.5 1.4-5.5 2-8 2s-5.5-.6-8-2Z"/></svg>
+            </div>
+            <div class="idea-body">
+              <p class="idea-tag">Halloween · Divertido</p>
+              <h3>Chapéu pontudo</h3>
+              <p>Um acessório, um personagem inteiro — sem perder a graça.</p>
+              <a href="#temas-halloween">Ver Temas de Halloween →</a>
+            </div>
+          </article>
+        </div>
+        <p class="catalog-empty" id="catalogo-vazio" hidden>Nenhuma ideia com esse nome. Tente “cavaleiro”, “urso” ou “abóbora”.</p>
+      </section>
+
+      <!-- Personagens -->
       <section class="section category" id="personagens">
         <div class="category-copy">
+          <p class="eyebrow">01 · Personagens</p>
           <h2>Personagens</h2>
           <p>Para quem já tem um personagem em mente — ou quer descobrir um. Ideias que vão dos clássicos às histórias de aventura.</p>
-          <ul class="chips">
-            <li>Clássicos</li>
-            <li>Aventura</li>
-            <li>Contos</li>
-            <li>Heróis</li>
-          </ul>
+          <ul class="chips"><li>Clássicos</li><li>Aventura</li><li>Contos</li><li>Heróis</li></ul>
+          <a class="text-link" href="#catalogo" data-goto-filter="personagens">Ver ideias de personagens no catálogo →</a>
         </div>
         <figure class="photo section-photo">
           <img src="assets/personagens-cavaleiro-medieval.svg" width="900" height="470" loading="lazy" decoding="async" alt="Pessoa fantasiada de cavaleiro medieval com armadura e alabarda" />
         </figure>
       </section>
 
+      <!-- Mascotes -->
       <section class="section category category--reverse" id="mascotes">
         <div class="category-copy">
+          <p class="eyebrow">02 · Mascotes</p>
           <h2>Mascotes</h2>
-          <p>Fantasias de corpo inteiro, pensadas para eventos, festas e fotos.</p>
-          <ul class="chips">
-            <li>Corpo inteiro</li>
-            <li>Eventos</li>
-            <li>Festas</li>
-          </ul>
+          <p>Fantasias de corpo inteiro, pensadas para eventos, festas e fotos. É o personagem que abraça, posa e vira a foto da noite.</p>
+          <ul class="chips"><li>Corpo inteiro</li><li>Eventos</li><li>Festas</li></ul>
+          <a class="text-link" href="#catalogo" data-goto-filter="mascotes">Ver ideias de mascotes no catálogo →</a>
         </div>
         <figure class="photo section-photo">
           <img src="assets/mascotes-urso.svg" width="900" height="600" loading="lazy" decoding="async" alt="Mascote de urso de corpo inteiro com capa vermelha" />
         </figure>
       </section>
 
-      <section class="section category" id="temas-halloween">
-        <div class="category-copy">
-          <h2>Temas de Halloween</h2>
-          <p>Do assustador ao divertido: temas para entrar no clima da data sem perder a graça.</p>
-          <ul class="chips">
-            <li>Assustador</li>
-            <li>Divertido</li>
-            <li>Mistério</li>
-          </ul>
+      <!-- Halloween em destaque -->
+      <section class="halloween" id="temas-halloween">
+        <div class="halloween-inner">
+          <div class="halloween-copy">
+            <p class="eyebrow eyebrow--light">03 · Temas de Halloween</p>
+            <h2>A noite mais sombria do ano pede um tema.</h2>
+            <p>Do assustador ao divertido: temas para entrar no clima da data sem perder a graça — abóbora, fantasma, chapéu pontudo e o que a névoa trouxer.</p>
+            <ul class="chips chips--dark"><li>Assustador</li><li>Divertido</li><li>Mistério</li></ul>
+            <a class="button button--primary" href="#catalogo" data-goto-filter="halloween">Ver ideias de Halloween</a>
+          </div>
+          <figure class="photo halloween-photo">
+            <img src="assets/halloween-abobora.svg" width="900" height="470" loading="lazy" decoding="async" alt="Figura com cabeça de abóbora em floresta com névoa alaranjada" />
+          </figure>
         </div>
-        <figure class="photo section-photo">
-          <img src="assets/halloween-abobora.svg" width="900" height="470" loading="lazy" decoding="async" alt="Figura com cabeça de abóbora em floresta com névoa alaranjada" />
-        </figure>
+      </section>
+
+      <!-- Como funciona (uso da página) -->
+      <section class="section" id="como-funciona">
+        <div class="section-head">
+          <p class="eyebrow">Como funciona</p>
+          <h2>Da ideia ao tema, em três passos</h2>
+        </div>
+        <ol class="steps">
+          <li><span class="step-num">1</span><h3>Escolha uma categoria</h3><p>Personagens, mascotes ou Halloween — pelo clima da festa.</p></li>
+          <li><span class="step-num">2</span><h3>Filtre as ideias</h3><p>No catálogo, filtre por categoria ou busque pelo nome do tema.</p></li>
+          <li><span class="step-num">3</span><h3>Monte seu tema</h3><p>Junte personagem, acessórios e cores a partir da ideia escolhida.</p></li>
+        </ol>
       </section>
     </main>
 
     <footer class="site-footer">
       <a class="brand footer-brand" href="#topo">
-        <span class="brand-mark" aria-hidden="true">✦</span>
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 4c-5 0-9 2.5-11 7l-4 6 6-1c4.5-1 8-5 9-12Z"/><path d="M9 11c-2.5.5-4.5 2-5.5 4.5C5.5 15 7 14.5 8 13.5"/></svg>
+        </span>
         <span>Pegasus <strong>Fantasy</strong></span>
       </a>
+      <nav class="footer-nav" aria-label="Rodapé">
+        <a href="#categorias">Categorias</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#temas-halloween">Halloween</a>
+        <a href="#topo">Voltar ao topo</a>
+      </nav>
       <p>Personagens, mascotes e temas de Halloween.</p>
     </footer>
 
     <script>
-      const menu = document.querySelector(".dropdown");
+      (function () {
+        var cards = Array.prototype.slice.call(document.querySelectorAll(".idea-card"));
+        var buttons = Array.prototype.slice.call(document.querySelectorAll(".filter"));
+        var search = document.getElementById("busca");
+        var count = document.getElementById("catalogo-contagem");
+        var empty = document.getElementById("catalogo-vazio");
+        var active = "todas";
 
-      menu.addEventListener("click", (event) => {
-        if (event.target.closest("a")) menu.open = false;
-      });
-
-      document.addEventListener("click", (event) => {
-        if (!menu.contains(event.target)) menu.open = false;
-      });
-
-      document.addEventListener("keydown", (event) => {
-        if (event.key === "Escape" && menu.open) {
-          menu.open = false;
-          menu.querySelector("summary").focus();
+        function normalize(text) {
+          return text.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
         }
-      });
+
+        function apply() {
+          var term = normalize(search.value.trim());
+          var visible = 0;
+          cards.forEach(function (card) {
+            var matchesCategory = active === "todas" || card.dataset.category === active;
+            var matchesSearch = !term || normalize(card.dataset.name + " " + card.textContent).indexOf(term) !== -1;
+            var show = matchesCategory && matchesSearch;
+            card.hidden = !show;
+            if (show) visible++;
+          });
+          count.textContent = visible === 1 ? "1 ideia" : visible + " ideias";
+          empty.hidden = visible !== 0;
+        }
+
+        function setFilter(name) {
+          active = name;
+          buttons.forEach(function (button) {
+            var selected = button.dataset.filter === name;
+            button.classList.toggle("is-active", selected);
+            button.setAttribute("aria-pressed", selected ? "true" : "false");
+          });
+          apply();
+        }
+
+        buttons.forEach(function (button) {
+          button.addEventListener("click", function () { setFilter(button.dataset.filter); });
+        });
+        search.addEventListener("input", apply);
+        document.querySelectorAll("[data-goto-filter]").forEach(function (link) {
+          link.addEventListener("click", function () { setFilter(link.dataset.gotoFilter); });
+        });
+        apply();
+      })();
     </script>
   </body>
 </html>
